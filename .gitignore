@@ -1,0 +1,16 @@
+# Archivos de desarrollo local
+INICIAR_SERVIDOR.bat
+servidor.py
+test_player.html
+buscar_canciones.html
+INSTRUCCIONES.md
+COMO_AGREGAR_CANCIONES_SPOTIFY.md
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
